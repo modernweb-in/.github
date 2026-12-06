@@ -18,7 +18,8 @@ The goal is to go beyond basic tutorials by sharing practical implementations, e
 
 | Project | Description | Status |
 |---|---|---|
-| [Modern Web AI Writing Assistant](https://github.com/modernweb-in/mw-ai-writing-assistant-tutorial) | AI-powered writing assistant built with Next.js and modern web technologies | Tutorial resources available |
+| [Modern Web AI Writing Assistant](https://github.com/modernweb-in/mw-ai-writing-assistant-tutorial) | AI-powered writing assistant built with Next.js and modern web technologies | Completed, Available on YouTube |
+| [Modern Web URL Shortener](https://github.com/modernweb-in/mw-url-shortener-tutorial) | URL Shortener built with Next.js, Prisma, PostgreSQL, Redis and other modern web technologies | Tutorial resources available |
 
 More projects and implementations will be added as the collection grows.
 
